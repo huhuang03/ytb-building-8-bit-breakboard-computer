@@ -1,0 +1,7 @@
+* Notes
+- https://www.youtube.com/watch?v=HyznrdDSSGM&list=PLowKtXNTBypGqImE405J2565dvjafglHU&ab_channel=BenEater
+- the target cpu is 6502
+
+
+* soft
+- ~D:\Program Files\Qucs-S-25.2.99-bdc088a-win64\bin~

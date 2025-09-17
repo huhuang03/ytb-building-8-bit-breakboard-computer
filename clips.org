@@ -1,0 +1,16 @@
+* 74ls74
+D flip
+
+#+begin_src 
+74ls74sn
+lx5l435a
+#+end_src
+
+* 74ls173
+4bit D-type registers with 3 state outputs
+
+* 74ls245
+octal bus transceiver
+* 74ls283
+4-bit binary adder with fast carry
+
